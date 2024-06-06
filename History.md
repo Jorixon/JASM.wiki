@@ -6,4 +6,4 @@ The first versions of GIMI_MM was simply a Mod Organizer clone. Super primitive 
 
 So, I decided to create a new project and rewrite GIMI_MM and turn it into the current layout that JASM has today. An overview of the characters and a character details page to enable and disable mods. I rewrote a lot of the code then, but still, a lot of the messy old quick code I wrote for fun is still in use today...
 
-If you ever study the JASM code you will see that the code style, and architecture is all over the place. It is what it is. Certain features were never thought of, and the scope of the application was nevers supposed to get this big. You could say there are certain parts of the code I'd rather not touch if I dont have, like the drag and drop code, we dont talk about that here.
+If you ever study the JASM code you will see that the code style, and architecture is all over the place. It is what it is. Certain features were never thought of, and the scope of the application was nevers supposed to get this big. You could say there are certain parts of the code I'd rather not touch if I dont have to, like the drag and drop code, we dont talk about that here.
