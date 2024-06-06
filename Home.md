@@ -2,6 +2,8 @@ Welcome to the JASM wiki!
 
 Creating this wiki to document choices and the workings of certain features.
 
+JASM writes logs and notifications to the `log.txt` file in the logs folder in the root of the JASM folder. This can be useful to check if something weird happens.
+
 JASM stores app related settings here `%LocalAppData%\JASM`. This includes personal settings, presets, and mod download cache.
 
 JASM stores tmp files here `%LocalAppData%\Temp\JASM_TMP` this folder is deleted on shutdown.
