@@ -30,7 +30,10 @@ Last file is the `game.json`. This just contains some general data about the gam
 
 
 
-## Adding a character
+## Manually adding a character
+
+> [!NOTE]  
+> The asset folder is replaced when installing a new version of JASM. This means that if you change/add/remove something in the Assets folder it will be discarded when installing a new JASM version
 
 Adding a character is simple. The category json files are a list of objects, adding a character is as easy as copying an existing character and changing some text fields. JASM will automatically read the new character when starting up.
 
